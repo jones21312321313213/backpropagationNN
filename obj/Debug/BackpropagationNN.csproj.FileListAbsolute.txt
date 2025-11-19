@@ -1,0 +1,11 @@
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\bin\Debug\BackpropagationNN.exe.config
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\bin\Debug\BackpropagationNN.exe
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\bin\Debug\BackpropagationNN.pdb
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.csproj.AssemblyReference.cache
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.Form1.resources
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.Properties.Resources.resources
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.csproj.GenerateResource.cache
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.csproj.CoreCompileInputs.cache
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.exe
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.pdb
+C:\Users\zyla\IntSys\BackpropagationNN\BackpropagationNN\obj\Debug\BackpropagationNN.exe.config
